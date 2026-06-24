@@ -1,93 +1,349 @@
 # MindLedger for Real Estate
 
+MindLedger for Real Estate is a **modular, self-hostable real estate operating system** designed to unify CRM, marketing, listings, compliance, analytics, accessibility, and AI automation into a single AGPL-3.0+ platform.
 
+It is powered by a dual-AI architecture (WebGuard + AgentDesk MOLTBOT) and built to support continuous evolution through open-source modules, compliance-aware automation, and agent-controlled customization.
 
-## Getting started
+---
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+# 🧠 System Overview
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+MindLedger is composed of modular systems that can be added, removed, or replaced without breaking core functionality.
 
-## Add your files
+It is designed for:
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+- Real estate agents and brokerages  
+- FSBO / FRBO marketplaces  
+- Property marketing platforms  
+- Local service ecosystems  
+- Compliance-driven housing platforms  
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/Roxanne_Ardary/mindledger-for-real-estate.git
-git branch -M main
-git push -uf origin main
-```
+---
 
-## Integrate with your tools
+# 🤖 Core AI System (MOLTBOT)
 
-* [Set up project integrations](https://gitlab.com/Roxanne_Ardary/mindledger-for-real-estate/-/settings/integrations)
+## 🌐 WebGuard MOLTBOT (Public / Host-Side)
+Handles all public-facing systems:
 
-## Collaborate with your team
+- Housing listings (MLS + scraped + manual)
+- FSBO / FRBO property systems
+- Blog and content distribution
+- Business directory
+- Customer Care Center (CCC)
+- Public analytics and listing guidance
+- Voice-on-demand accessibility interface
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+### WebGuard Capabilities
+- Natural language Q&A for listings and markets  
+- Voice navigation for full accessibility (ADA-first design)  
+- Property explanation (pricing, zoning, taxes, flood maps)  
+- Compliance enforcement (Fair Housing, FTC, MLS rules)  
+- Step-by-step user assistance for transactions  
 
-## Test and Deploy
+---
 
-Use the built-in continuous integration in GitLab.
+## 🖥️ AgentDesk MOLTBOT (Private / Agent-Side)
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+Handles operational systems:
 
-***
+- CRM and lead management  
+- Marketing automation  
+- Social media management (Hootsuite-level module)  
+- Billing and commissions  
+- Payroll and accounting integration  
+- Analytics and forecasting  
+- Listing approval workflows  
+- System configuration and module control  
 
-# Editing this README
+### AgentDesk Capabilities
+- Predictive lead scoring  
+- Deal forecasting  
+- Campaign automation  
+- Natural language system control  
+- Safe module deployment validation  
+- Compliance and legal alerts  
+- Business intelligence reporting  
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+---
 
-## Suggestions for a good README
+# 🧩 Modular System Architecture
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+Each module is:
 
-## Name
-Choose a self-explaining name for your project.
+- Independently deployable  
+- Version-controlled  
+- Permission-scoped  
+- API-driven  
+- MOLTBOT-aware  
+- Hot-swappable without system collapse  
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+---
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+# 🏡 Housing & Listings Module
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+- Hourly MLS ingestion  
+- Public listing scraping (where legal)  
+- FSBO / FRBO listing systems  
+- Dynamic property pages:
+  - Neighborhood
+  - City
+  - County
+  - ZIP
+  - Property type  
+- Up to 40 images per listing  
+- Document uploads (inspection, survey, HOA, lease, appraisal)  
+- 40-year historical sales data (when available)  
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+## Public Record Data
+- Lot & block  
+- Legal description  
+- Flood maps  
+- Zoning classification  
+- Tax assessor data  
+- Flagging for missing or questionable records  
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+## Accessibility Property Data
+- ADA modifications (ramps, lifts, bathrooms, door widths, elevators)  
+- Visual/audio accessibility features  
+- Verified documentation upload  
+- Accessibility compliance tagging  
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+---
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+# 👥 CRM MODULE
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+- Contact, lead, and client management  
+- Tags, segmentation, custom fields  
+- Activity tracking (calls, emails, tasks)  
+- Kanban pipeline management  
+- Map-based territory view  
+- AI lead scoring  
+- Deal forecasting  
+- Import/export validation with deduplication  
+- CRM-to-social integration  
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+---
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+# 📣 MARKETING COMMAND MODULE (HOOTSUITE-LIKE)
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+- Multi-platform social media posting  
+- Scheduling calendar (drag-and-drop)  
+- Bulk post publishing  
+- AI-generated captions and hashtags  
+- Campaign automation  
+- Engagement inbox (DMs, comments, mentions)  
+- CRM-linked social lead capture  
 
-## License
-For open source projects, say how it is licensed.
+## Analytics
+- Engagement tracking  
+- Conversion attribution  
+- Traffic-to-lead pipeline tracking  
+- ROI analysis per campaign  
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+---
+
+# 📝 BLOG & CONTENT SYSTEM
+
+- Full media hosting (images, video, embeds)  
+- SEO optimization engine  
+- Auto-generated metadata  
+- Snippet distribution to listing pages  
+- Voice-enabled reading mode  
+- Content categorization system  
+
+---
+
+# 🏢 BUSINESS DIRECTORY MODULE
+
+- Real estate service providers + local businesses  
+- License verification required  
+- Document upload verification  
+- Paid and free listing tiers  
+- Receipt-verified user reviews  
+- Automated business notifications for reviews  
+- Two-way business response system  
+
+---
+
+# 🏠 FSBO / FRBO MODULE
+
+- Owner-managed property listings  
+- Agent-controlled pricing models  
+- Commission/fee customization  
+- Document + image uploads  
+- SEO-optimized listing pages  
+- Product advertisement insertion (every N images configurable)  
+
+---
+
+# 🧾 CUSTOMER CARE CENTER (CCC)
+
+- Secure 2FA login  
+- Document upload vault  
+- Buyer/seller checklists  
+- Closing cost calculators  
+- Mortgage document review assistance  
+- FTC + privacy compliance workflows  
+- Voice + text MOLTBOT assistance  
+
+---
+
+# 📊 ANALYTICS MODULE
+
+- Website traffic analytics  
+- Listing performance tracking  
+- Funnel visualization  
+- Conversion tracking  
+- Social media analytics integration  
+- CRM-to-sale attribution tracking  
+
+---
+
+# 🗣️ ACCESSIBILITY SYSTEM (VOICE-ON-DEMAND)
+
+- Full voice control across all modules  
+- Screen-reader compatibility  
+- Auditory system feedback  
+- Hands-free navigation  
+- Adjustable voice tone, speed, verbosity  
+- Encrypted voice data handling  
+
+### Critical Requirement
+WebGuard must prioritize accessibility-first design for public users.
+
+---
+
+# 📣 SOCIAL MEDIA COMMAND MODULE (AGENTDESK EXTENSION)
+
+- Multi-platform social media management  
+- Unified inbox (comments, messages, mentions)  
+- Scheduling calendar  
+- AI content generation  
+- Campaign automation  
+- CRM integration for lead capture  
+- Compliance scanning (real estate laws + fair housing rules)  
+
+---
+
+# 🔄 CONTINUOUS FEATURE DISCOVERY ENGINE
+
+- Scans open-source ecosystem for improvements  
+- Detects new real estate tech modules  
+- Generates integration reports  
+- Requires agent approval for deployment  
+- Ensures compliance + system integrity  
+
+---
+
+# 🎉 INNOVATION & COMMUNITY LAYER
+
+- User-submitted feature enhancements  
+- System-wide notifications for approved innovations  
+- Attribution tracking  
+- Community-driven evolution system  
+
+---
+
+# 🔐 SECURITY SYSTEM
+
+- Zero-trust architecture  
+- Role-based access control  
+- End-to-end encryption  
+- Audit logging across all modules  
+- API token isolation  
+- Secure sandbox execution for modules  
+
+---
+
+# 💾 BACKUP & RECOVERY SYSTEM
+
+- Hourly/daily/weekly backups  
+- Incremental + full snapshot system  
+- Version rollback per module  
+- Disaster recovery tooling  
+- Encrypted backup storage  
+
+---
+
+# 🌐 WEBSITE CUSTOMIZATION ENGINE
+
+Agents can:
+
+- Add/remove modules from public view  
+- Reorder layout structure  
+- Enable/disable features per market  
+- Customize branding and UX  
+- Preview changes before publishing  
+
+### Safety Constraint
+All changes are validated by MOLTBOT for:
+
+- Compliance  
+- Data integrity  
+- Dependency safety  
+- Accessibility requirements  
+
+Automatic backup is created before every change.
+
+---
+
+# ⚖️ COMPLIANCE SYSTEM
+
+Enforces:
+
+- Fair Housing laws  
+- ADA accessibility requirements  
+- FTC advertising compliance  
+- MLS regulations  
+- State/local real estate laws  
+- Landlord/tenant laws  
+- Data privacy regulations  
+
+---
+
+# 📦 DEPLOYMENT SUPPORT
+
+Supports:
+
+- Self-hosted deployments  
+- Cloud deployments  
+- Hybrid deployments  
+- Multi-node scaling  
+- Modular microservice architecture  
+
+---
+
+# 📌 PROJECT STATEMENT
+
+MindLedger for Real Estate is a **modular, AGPL-3.0+ licensed real estate operating system** combining:
+
+- CRM  
+- Listings infrastructure  
+- Marketing automation  
+- AI assistance  
+- Accessibility systems  
+- Compliance enforcement  
+- Business directories  
+- Customer care systems  
+- Analytics and reporting  
+
+into a unified, self-hostable platform.
+
+---
+
+## License & Notice Requirements
+
+MindLedger for Real Estate is released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.   
+By contributing to this project, you agree that your contributions will also be released under this license.
+
+Please note the following:
+
+- All contributions must comply with the **AGPL-3.0+** terms.  
+- Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
+  **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.  
+- The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.  
+  Any update that adds new contributors or modifies attribution should also update `notice.md`.  
+- When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.  
+- Network-deployed versions of this software must also remain fully AGPL-3.0+ compliant, including exposure of source code modifications when applicable under the license.  
+
+For full legal details, refer to the AGPL-3.0+ license and the project's `notice.md` file.
