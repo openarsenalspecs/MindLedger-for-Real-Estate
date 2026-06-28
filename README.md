@@ -347,3 +347,6 @@ Please note the following:
 - Network-deployed versions of this software must also remain fully AGPL-3.0+ compliant, including exposure of source code modifications when applicable under the license.  
 
 For full legal details, refer to the AGPL-3.0+ license and the project's `notice.md` file.
+
+**Open Arsenal Hub**  
+https://gitlab.com/Roxanne_Ardary/open-arsenal-specs
