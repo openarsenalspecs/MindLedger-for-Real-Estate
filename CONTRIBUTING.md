@@ -140,3 +140,6 @@ Contributors are encouraged to think in terms of:
 - AI-integrated workflows  
 
 MindLedger is a living system that evolves continuously through responsible contribution and structured modular growth.
+
+**Open Arsenal Hub**  
+https://gitlab.com/Roxanne_Ardary/open-arsenal-specs
