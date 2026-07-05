@@ -331,6 +331,23 @@ into a unified, self-hostable platform.
 
 ---
 
+## Specification Branding License (SBL)
+### Standard
+- Fully AGPL-3.0+ compliant system
+- Copyleft enforced for network deployments
+- Required attribution:
+  - Roxanne Ardary
+  - https://www.roxanneardary.com/
+
+### Optional
+
+- **Specification Branding License (SBL)**
+  - Attribution-free commercial deployment
+  - Pricing based on scale, usage, and deployment scope
+  - [https://roxanneardary.com/mindledger-for-real-estate/](https://roxanneardary.com/mindledger-for-real-estate/)
+
+---
+
 ## License & Notice Requirements
 
 MindLedger for Real Estate is released under the **GNU Affero General Public License v3.0 or later (AGPL-3.0+)**.   
@@ -341,6 +358,7 @@ Please note the following:
 - All contributions must comply with the **AGPL-3.0+** terms.  
 - Under **Section 7** of the license, all redistributions, forks, and derivative works must preserve attribution to:  
   **Roxanne Ardary** and **[roxanneardary.com](https://www.roxanneardary.com/)**.  
+- MindLedger for Real Estate specificiations are free to use with attribution. A Specification Branding License can be negotiated upon request.
 - The project's **notice.md** file tracks attribution requirements and contributor acknowledgments.  
   Any update that adds new contributors or modifies attribution should also update `notice.md`.  
 - When submitting a pull request, ensure that any new files maintain the attribution headers where applicable.  
@@ -349,4 +367,4 @@ Please note the following:
 For full legal details, refer to the AGPL-3.0+ license and the project's `notice.md` file.
 
 **Open Arsenal Hub**  
-https://gitlab.com/Roxanne_Ardary/open-arsenal-specs
+[https://gitlab.com/Roxanne_Ardary/open-arsenal-specs](https://gitlab.com/Roxanne_Ardary/open-arsenal-specs) 
