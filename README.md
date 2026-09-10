@@ -1,6 +1,6 @@
 # MindLedger for Real Estate
 **One platform. Every property. Fully intelligent.**
-- HTML Mirror:  [https://roxanneardary.com/mindledger-for-real-estate/](https://roxanneardary.com/mindledger-for-real-estate/)  
+- HTML Mirror:  [https://roxanneardary.com/mindledger-for-real-estate-specification/](https://roxanneardary.com/mindledger-for-real-estate-specification/)  
 
 ---
 
